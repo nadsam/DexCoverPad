@@ -10,8 +10,6 @@
 
     <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
-    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
-    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
 
     <permission
         android:name="com.example.dex_touchpad.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
@@ -44,8 +42,7 @@
         <service
             android:name="com.example.dex_touchpad.services.TouchpadService"
             android:enabled="true"
-            android:exported="false"
-            android:foregroundServiceType="connectedDevice" />
+            android:exported="false" />
         <service
             android:name="com.example.dex_touchpad.services.ShizukuUserService"
             android:enabled="true"

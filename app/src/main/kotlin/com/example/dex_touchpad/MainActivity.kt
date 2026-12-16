@@ -142,7 +142,6 @@ class MainActivity : AppCompatActivity() {
         registerBroadcastReceiver()
         registerShizukuListeners()
 
-        startForegroundService(Intent(this, TouchpadService::class.java))
         bindService(
             Intent(this, TouchpadService::class.java),
             touchpadServiceConnection,

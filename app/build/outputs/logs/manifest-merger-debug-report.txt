@@ -1,24 +1,24 @@
 -- Merging decision tree log ---
 provider#rikka.shizuku.ShizukuProvider
-INJECTED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:40:9-46:82
+INJECTED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:36:9-42:82
 	android:enabled
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:44:13-35
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:40:13-35
 	android:authorities
 		INJECTED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:42:13-59
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:38:13-59
 	android:multiprocess
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:43:13-41
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:39:13-41
 	android:exported
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:45:13-36
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:41:13-36
 	android:permission
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:46:13-79
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:42:13-79
 	android:name
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:41:13-57
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:37:13-57
 manifest
-ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:2:1-49:12
-INJECTED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:2:1-49:12
-INJECTED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:2:1-49:12
-INJECTED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:2:1-49:12
+ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:2:1-45:12
+INJECTED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:2:1-45:12
+INJECTED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:2:1-45:12
+INJECTED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:2:1-45:12
 MERGED from [androidx.databinding:viewbinding:8.5.2] /home/codespace/.gradle/caches/transforms-4/1c68c9040e40f07d0fb16bb8353c8562/transformed/jetified-viewbinding-8.5.2/AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.android.material:material:1.12.0] /home/codespace/.gradle/caches/transforms-4/0592af20f6b9bdb7816a60eafd04b616/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/codespace/.gradle/caches/transforms-4/446d51d9e134c8274b0c54ebfc4936dd/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:2:1-7:12
@@ -84,16 +84,8 @@ uses-permission#android.permission.WAKE_LOCK
 ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:5:5-68
 	android:name
 		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:5:22-65
-uses-permission#android.permission.FOREGROUND_SERVICE
-ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:6:5-77
-	android:name
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:6:22-74
-uses-permission#android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE
-ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:7:5-94
-	android:name
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:7:22-91
 application
-ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:9:5-48:19
+ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:6:5-44:19
 MERGED from [com.google.android.material:material:1.12.0] /home/codespace/.gradle/caches/transforms-4/0592af20f6b9bdb7816a60eafd04b616/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.12.0] /home/codespace/.gradle/caches/transforms-4/0592af20f6b9bdb7816a60eafd04b616/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/codespace/.gradle/caches/transforms-4/2826eb81025cc6e5f4dac92ab4055a20/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
@@ -113,61 +105,59 @@ MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/codes
 MERGED from [androidx.startup:startup-runtime:1.1.1] /home/codespace/.gradle/caches/transforms-4/37c27debaa2bf5e963ad80711570e726/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
 MERGED from [androidx.startup:startup-runtime:1.1.1] /home/codespace/.gradle/caches/transforms-4/37c27debaa2bf5e963ad80711570e726/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
 	android:extractNativeLibs
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:15:9-41
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:12:9-41
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.13.1] /home/codespace/.gradle/caches/transforms-4/fb5b3d9f574af3852631ec8b9e16ca10/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:14:9-35
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:11:9-35
 	android:label
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:12:9-41
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:9:9-41
 	tools:ignore
 		ADDED from [dev.rikka.shizuku:provider:13.1.5] /home/codespace/.gradle/caches/transforms-4/fa9fa0473d7edefb30f63dac852baa08/transformed/jetified-provider-13.1.5/AndroidManifest.xml:10:18-69
 	android:roundIcon
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:13:9-54
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:10:9-54
 	android:icon
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:11:9-43
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:8:9-43
 	android:allowBackup
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:10:9-35
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:7:9-35
 	android:theme
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:16:9-49
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:13:9-49
 activity#com.example.dex_touchpad.MainActivity
-ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:18:9-26:20
+ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:15:9-23:20
 	android:exported
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:20:13-36
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:17:13-36
 	android:theme
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:21:13-53
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:18:13-53
 	android:name
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:19:13-41
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:16:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:22:13-25:29
+ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:19:13-22:29
 action#android.intent.action.MAIN
-ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:23:17-69
+ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:20:17-69
 	android:name
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:23:25-66
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:20:25-66
 category#android.intent.category.LAUNCHER
-ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:24:17-77
+ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:21:17-77
 	android:name
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:24:27-74
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:21:27-74
 service#com.example.dex_touchpad.services.TouchpadService
-ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:28:9-32:63
+ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:25:9-28:40
 	android:enabled
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:30:13-35
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:27:13-35
 	android:exported
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:31:13-37
-	android:foregroundServiceType
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:32:13-60
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:28:13-37
 	android:name
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:29:13-53
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:26:13-53
 service#com.example.dex_touchpad.services.ShizukuUserService
-ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:34:9-38:47
+ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:30:9-34:47
 	android:process
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:38:13-44
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:34:13-44
 	android:enabled
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:36:13-35
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:32:13-35
 	android:exported
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:37:13-37
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:33:13-37
 	android:name
-		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:35:13-56
+		ADDED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:31:13-56
 uses-sdk
 INJECTED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /workspaces/DexCoverPad/app/src/main/AndroidManifest.xml

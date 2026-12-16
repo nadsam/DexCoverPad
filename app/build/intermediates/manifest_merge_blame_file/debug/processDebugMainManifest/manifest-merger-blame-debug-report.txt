@@ -14,172 +14,164 @@
 12    <uses-permission android:name="android.permission.WAKE_LOCK" />
 12-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:5:5-68
 12-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:5:22-65
-13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
-13-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:6:5-77
-13-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:6:22-74
-14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
-14-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:7:5-94
-14-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:7:22-91
-15
-16    <permission
-16-->[androidx.core:core:1.13.1] /home/codespace/.gradle/caches/transforms-4/fb5b3d9f574af3852631ec8b9e16ca10/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
-17        android:name="com.example.dex_touchpad.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-17-->[androidx.core:core:1.13.1] /home/codespace/.gradle/caches/transforms-4/fb5b3d9f574af3852631ec8b9e16ca10/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
-18        android:protectionLevel="signature" />
-18-->[androidx.core:core:1.13.1] /home/codespace/.gradle/caches/transforms-4/fb5b3d9f574af3852631ec8b9e16ca10/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
-19
-20    <uses-permission android:name="com.example.dex_touchpad.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-20-->[androidx.core:core:1.13.1] /home/codespace/.gradle/caches/transforms-4/fb5b3d9f574af3852631ec8b9e16ca10/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
-20-->[androidx.core:core:1.13.1] /home/codespace/.gradle/caches/transforms-4/fb5b3d9f574af3852631ec8b9e16ca10/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
-21    <uses-permission android:name="moe.shizuku.manager.permission.API_V23" />
-21-->[dev.rikka.shizuku:provider:13.1.5] /home/codespace/.gradle/caches/transforms-4/fa9fa0473d7edefb30f63dac852baa08/transformed/jetified-provider-13.1.5/AndroidManifest.xml:8:5-78
-21-->[dev.rikka.shizuku:provider:13.1.5] /home/codespace/.gradle/caches/transforms-4/fa9fa0473d7edefb30f63dac852baa08/transformed/jetified-provider-13.1.5/AndroidManifest.xml:8:22-75
-22
-23    <application
-23-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:9:5-48:19
-24        android:allowBackup="true"
-24-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:10:9-35
-25        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-25-->[androidx.core:core:1.13.1] /home/codespace/.gradle/caches/transforms-4/fb5b3d9f574af3852631ec8b9e16ca10/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
-26        android:debuggable="true"
-27        android:extractNativeLibs="true"
-27-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:15:9-41
-28        android:icon="@mipmap/ic_launcher"
-28-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:11:9-43
-29        android:label="@string/app_name"
-29-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:12:9-41
-30        android:roundIcon="@mipmap/ic_launcher_round"
-30-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:13:9-54
-31        android:supportsRtl="true"
-31-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:14:9-35
-32        android:theme="@style/Theme.DexTouchpad" >
-32-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:16:9-49
-33        <activity
-33-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:18:9-26:20
-34            android:name="com.example.dex_touchpad.MainActivity"
-34-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:19:13-41
-35            android:exported="true"
-35-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:20:13-36
-36            android:theme="@style/Theme.DexTouchpad" >
-36-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:21:13-53
-37            <intent-filter>
-37-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:22:13-25:29
-38                <action android:name="android.intent.action.MAIN" />
-38-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:23:17-69
-38-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:23:25-66
-39
-40                <category android:name="android.intent.category.LAUNCHER" />
-40-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:24:17-77
-40-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:24:27-74
-41            </intent-filter>
-42        </activity>
-43
-44        <service
-44-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:28:9-32:63
-45            android:name="com.example.dex_touchpad.services.TouchpadService"
-45-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:29:13-53
-46            android:enabled="true"
-46-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:30:13-35
-47            android:exported="false"
-47-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:31:13-37
-48            android:foregroundServiceType="connectedDevice" />
-48-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:32:13-60
-49        <service
-49-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:34:9-38:47
-50            android:name="com.example.dex_touchpad.services.ShizukuUserService"
-50-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:35:13-56
-51            android:enabled="true"
-51-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:36:13-35
-52            android:exported="false"
-52-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:37:13-37
-53            android:process=":user_service" />
-53-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:38:13-44
-54
-55        <provider
-56            android:name="rikka.shizuku.ShizukuProvider"
-56-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:41:13-57
-57            android:authorities="com.example.dex_touchpad.shizuku"
-57-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:42:13-59
-58            android:enabled="true"
-58-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:44:13-35
-59            android:exported="true"
-59-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:45:13-36
-60            android:multiprocess="false"
-60-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:43:13-41
-61            android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" />
-61-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:46:13-79
-62        <provider
-62-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/transforms-4/351b9de7397c387523702525ca94b606/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
-63            android:name="androidx.startup.InitializationProvider"
-63-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/transforms-4/351b9de7397c387523702525ca94b606/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:25:13-67
-64            android:authorities="com.example.dex_touchpad.androidx-startup"
-64-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/transforms-4/351b9de7397c387523702525ca94b606/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:26:13-68
-65            android:exported="false" >
-65-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/transforms-4/351b9de7397c387523702525ca94b606/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:27:13-37
+13
+14    <permission
+14-->[androidx.core:core:1.13.1] /home/codespace/.gradle/caches/transforms-4/fb5b3d9f574af3852631ec8b9e16ca10/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+15        android:name="com.example.dex_touchpad.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+15-->[androidx.core:core:1.13.1] /home/codespace/.gradle/caches/transforms-4/fb5b3d9f574af3852631ec8b9e16ca10/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+16        android:protectionLevel="signature" />
+16-->[androidx.core:core:1.13.1] /home/codespace/.gradle/caches/transforms-4/fb5b3d9f574af3852631ec8b9e16ca10/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+17
+18    <uses-permission android:name="com.example.dex_touchpad.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+18-->[androidx.core:core:1.13.1] /home/codespace/.gradle/caches/transforms-4/fb5b3d9f574af3852631ec8b9e16ca10/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+18-->[androidx.core:core:1.13.1] /home/codespace/.gradle/caches/transforms-4/fb5b3d9f574af3852631ec8b9e16ca10/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+19    <uses-permission android:name="moe.shizuku.manager.permission.API_V23" />
+19-->[dev.rikka.shizuku:provider:13.1.5] /home/codespace/.gradle/caches/transforms-4/fa9fa0473d7edefb30f63dac852baa08/transformed/jetified-provider-13.1.5/AndroidManifest.xml:8:5-78
+19-->[dev.rikka.shizuku:provider:13.1.5] /home/codespace/.gradle/caches/transforms-4/fa9fa0473d7edefb30f63dac852baa08/transformed/jetified-provider-13.1.5/AndroidManifest.xml:8:22-75
+20
+21    <application
+21-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:6:5-44:19
+22        android:allowBackup="true"
+22-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:7:9-35
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.13.1] /home/codespace/.gradle/caches/transforms-4/fb5b3d9f574af3852631ec8b9e16ca10/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+24        android:debuggable="true"
+25        android:extractNativeLibs="true"
+25-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:12:9-41
+26        android:icon="@mipmap/ic_launcher"
+26-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:8:9-43
+27        android:label="@string/app_name"
+27-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:9:9-41
+28        android:roundIcon="@mipmap/ic_launcher_round"
+28-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:10:9-54
+29        android:supportsRtl="true"
+29-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:11:9-35
+30        android:theme="@style/Theme.DexTouchpad" >
+30-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:13:9-49
+31        <activity
+31-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:15:9-23:20
+32            android:name="com.example.dex_touchpad.MainActivity"
+32-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:16:13-41
+33            android:exported="true"
+33-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:17:13-36
+34            android:theme="@style/Theme.DexTouchpad" >
+34-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:18:13-53
+35            <intent-filter>
+35-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:19:13-22:29
+36                <action android:name="android.intent.action.MAIN" />
+36-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:20:17-69
+36-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:20:25-66
+37
+38                <category android:name="android.intent.category.LAUNCHER" />
+38-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:21:17-77
+38-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:21:27-74
+39            </intent-filter>
+40        </activity>
+41
+42        <service
+42-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:25:9-28:40
+43            android:name="com.example.dex_touchpad.services.TouchpadService"
+43-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:26:13-53
+44            android:enabled="true"
+44-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:27:13-35
+45            android:exported="false" />
+45-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:28:13-37
+46        <service
+46-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:30:9-34:47
+47            android:name="com.example.dex_touchpad.services.ShizukuUserService"
+47-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:31:13-56
+48            android:enabled="true"
+48-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:32:13-35
+49            android:exported="false"
+49-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:33:13-37
+50            android:process=":user_service" />
+50-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:34:13-44
+51
+52        <provider
+53            android:name="rikka.shizuku.ShizukuProvider"
+53-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:37:13-57
+54            android:authorities="com.example.dex_touchpad.shizuku"
+54-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:38:13-59
+55            android:enabled="true"
+55-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:40:13-35
+56            android:exported="true"
+56-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:41:13-36
+57            android:multiprocess="false"
+57-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:39:13-41
+58            android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" />
+58-->/workspaces/DexCoverPad/app/src/main/AndroidManifest.xml:42:13-79
+59        <provider
+59-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/transforms-4/351b9de7397c387523702525ca94b606/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+60            android:name="androidx.startup.InitializationProvider"
+60-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/transforms-4/351b9de7397c387523702525ca94b606/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:25:13-67
+61            android:authorities="com.example.dex_touchpad.androidx-startup"
+61-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/transforms-4/351b9de7397c387523702525ca94b606/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:26:13-68
+62            android:exported="false" >
+62-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/transforms-4/351b9de7397c387523702525ca94b606/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:27:13-37
+63            <meta-data
+63-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/transforms-4/351b9de7397c387523702525ca94b606/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+64                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+64-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/transforms-4/351b9de7397c387523702525ca94b606/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+65                android:value="androidx.startup" />
+65-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/transforms-4/351b9de7397c387523702525ca94b606/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
 66            <meta-data
-66-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/transforms-4/351b9de7397c387523702525ca94b606/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
-67                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-67-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/transforms-4/351b9de7397c387523702525ca94b606/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+66-->[androidx.lifecycle:lifecycle-process:2.8.4] /home/codespace/.gradle/caches/transforms-4/0d3291750dda375d9f1da5b7c69e5bbe/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:29:13-31:52
+67                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+67-->[androidx.lifecycle:lifecycle-process:2.8.4] /home/codespace/.gradle/caches/transforms-4/0d3291750dda375d9f1da5b7c69e5bbe/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:30:17-78
 68                android:value="androidx.startup" />
-68-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/transforms-4/351b9de7397c387523702525ca94b606/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
+68-->[androidx.lifecycle:lifecycle-process:2.8.4] /home/codespace/.gradle/caches/transforms-4/0d3291750dda375d9f1da5b7c69e5bbe/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:31:17-49
 69            <meta-data
-69-->[androidx.lifecycle:lifecycle-process:2.8.4] /home/codespace/.gradle/caches/transforms-4/0d3291750dda375d9f1da5b7c69e5bbe/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:29:13-31:52
-70                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-70-->[androidx.lifecycle:lifecycle-process:2.8.4] /home/codespace/.gradle/caches/transforms-4/0d3291750dda375d9f1da5b7c69e5bbe/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:30:17-78
+69-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+70                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+70-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
 71                android:value="androidx.startup" />
-71-->[androidx.lifecycle:lifecycle-process:2.8.4] /home/codespace/.gradle/caches/transforms-4/0d3291750dda375d9f1da5b7c69e5bbe/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:31:17-49
-72            <meta-data
-72-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
-73                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-73-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
-74                android:value="androidx.startup" />
-74-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
-75        </provider>
-76
-77        <meta-data
-77-->[dev.rikka.shizuku:provider:13.1.5] /home/codespace/.gradle/caches/transforms-4/fa9fa0473d7edefb30f63dac852baa08/transformed/jetified-provider-13.1.5/AndroidManifest.xml:11:9-13:36
-78            android:name="moe.shizuku.client.V3_SUPPORT"
-78-->[dev.rikka.shizuku:provider:13.1.5] /home/codespace/.gradle/caches/transforms-4/fa9fa0473d7edefb30f63dac852baa08/transformed/jetified-provider-13.1.5/AndroidManifest.xml:12:13-57
-79            android:value="true" />
-79-->[dev.rikka.shizuku:provider:13.1.5] /home/codespace/.gradle/caches/transforms-4/fa9fa0473d7edefb30f63dac852baa08/transformed/jetified-provider-13.1.5/AndroidManifest.xml:13:13-33
-80
-81        <receiver
-81-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
-82            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-82-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
-83            android:directBootAware="false"
-83-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
-84            android:enabled="true"
-84-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
-85            android:exported="true"
-85-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
-86            android:permission="android.permission.DUMP" >
-86-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+71-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+72        </provider>
+73
+74        <meta-data
+74-->[dev.rikka.shizuku:provider:13.1.5] /home/codespace/.gradle/caches/transforms-4/fa9fa0473d7edefb30f63dac852baa08/transformed/jetified-provider-13.1.5/AndroidManifest.xml:11:9-13:36
+75            android:name="moe.shizuku.client.V3_SUPPORT"
+75-->[dev.rikka.shizuku:provider:13.1.5] /home/codespace/.gradle/caches/transforms-4/fa9fa0473d7edefb30f63dac852baa08/transformed/jetified-provider-13.1.5/AndroidManifest.xml:12:13-57
+76            android:value="true" />
+76-->[dev.rikka.shizuku:provider:13.1.5] /home/codespace/.gradle/caches/transforms-4/fa9fa0473d7edefb30f63dac852baa08/transformed/jetified-provider-13.1.5/AndroidManifest.xml:13:13-33
+77
+78        <receiver
+78-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+79            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+79-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+80            android:directBootAware="false"
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+81            android:enabled="true"
+81-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+82            android:exported="true"
+82-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+83            android:permission="android.permission.DUMP" >
+83-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+84            <intent-filter>
+84-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+85                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+86            </intent-filter>
 87            <intent-filter>
-87-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
-88                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-88-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
-88-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+88                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
 89            </intent-filter>
 90            <intent-filter>
-90-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
-91                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-91-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
-91-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+91                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
 92            </intent-filter>
 93            <intent-filter>
-93-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
-94                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-94-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
-94-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+93-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+94                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
 95            </intent-filter>
-96            <intent-filter>
-96-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
-97                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-97-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
-97-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/codespace/.gradle/caches/transforms-4/6837eb55a7297637a443a529448e668f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
-98            </intent-filter>
-99        </receiver>
-100    </application>
-101
-102</manifest>
+96        </receiver>
+97    </application>
+98
+99</manifest>
