@@ -1,0 +1,19 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color background
+color text_primary
+color text_secondary
+drawable ic_launcher_background
+id btn_left_click
+id btn_reconnect
+id btn_right_click
+id sensitivity_seekbar
+id status_text
+id touchpad_view
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.DexTouchpad
+xml backup_rules
